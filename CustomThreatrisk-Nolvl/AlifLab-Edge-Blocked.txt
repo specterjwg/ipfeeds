@@ -1,7 +1,7 @@
 # AlifLab edge — IPs blocked on my own servers (alifsec.my · aliflab.my)
 # Sources: CrowdSec alerts + Cloudflare mitigations (block + challenge)
 # Window: rolling 30 days since last seen · updated daily by auditd_server
-# Generated: 2026-12-31 12:54 UTC · 1565 IPs
+# Generated: 2026-12-31 13:53 UTC · 1567 IPs
 # Excluded: private/reserved ranges and Cloudflare / Google / Microsoft networks
 # False positives are possible — validate before enforcing in production.
 1.24.16.9
@@ -163,6 +163,7 @@
 40.160.16.154
 40.160.26.3
 41.210.157.23
+43.106.6.164
 43.106.52.85
 43.106.70.160
 43.106.72.130
@@ -655,6 +656,7 @@
 54.216.5.16
 54.221.156.200
 54.224.27.87
+54.226.9.66
 54.226.220.5
 54.234.30.13
 54.234.142.212
